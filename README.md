@@ -2,7 +2,7 @@
 
 A Flask-based REST API that provides access to Indian bank data including bank names, branches, and branch details using IFSC codes.
 
-**Live API**: [https://rest-api-27.vercel.app](https://rest-api-27.vercel.app){:target="_blank"}
+**Live API**: <a href="https://rest-api-27.vercel.app" target="_blank">https://rest-api-27.vercel.app</a>
 
 **Total Development Time**: Approximately 5-6 hours
 - Database setup and data processing: 2 hour
