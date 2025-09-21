@@ -1,7 +1,5 @@
 # REST-API-27
 
-# Indian Banks REST API
-
 A Flask-based REST API that provides access to Indian bank data including bank names, branches, and branch details using IFSC codes.
 
 **Live API**: [https://rest-api-27.vercel.app](https://rest-api-27.vercel.app)
@@ -74,6 +72,7 @@ pip install -r requirements.txt
 ```
 
 ## Project Structure
+'''
 REST-API/
 ├── main.py              # Main Flask application
 ├── database.py          # Database connection and utilities
@@ -82,4 +81,4 @@ REST-API/
 ├── indian_banks.db      # SQLite database file
 ├── bank.csv            # Source data file
 └── README.md           # Project documentation
->>>>>>> f200f84 (Initial commit)
+'''
