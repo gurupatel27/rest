@@ -1,0 +1,9 @@
+1.python3 -m venv api_env
+
+2.api_env/Scripts/activate
+
+3.pip3 install flask
+
+4.pip3 install flask-sqlalchemy
+
+5.pip3 freeze > requirements.txt
